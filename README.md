@@ -1,16 +1,31 @@
-## Hi there 👋
+# Waldir Borges Souza Louzada
 
-<!--
-**waldirlou/waldirlou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Analista de Suporte N1 na Digifarma desde janeiro de 2026 e estudante de Sistemas de Informação (7º período, Faculdade Única, conclusão prevista para agosto de 2027). Busco uma oportunidade como **Programador Júnior** ou **Analista de Dados Júnior**, em trabalho remoto ou presencial.
 
-Here are some ideas to get you started:
+## Projeto em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Support AI](https://github.com/waldirlou/support-ai)
+
+Assistente de suporte com IA em produção, desenvolvido com Python, Streamlit e Groq. O projeto conta com base de conhecimento própria, envio de capturas de tela, fila de aprovação de aprendizado, notificações e painel de administração.
+
+## Tecnologias
+
+- Python
+- React
+- SQL
+- PL/SQL
+- Streamlit
+- IA generativa
+- Excel
+- BI
+- Git
+
+## Experiência
+
+- **Analista de Suporte N1 — Digifarma** (desde jan/2026)
+- **Técnico de TI — Depósito de Construção G Gomes** (mai/2024–dez/2025), com atuação em sistemas TOTVS e CITEL
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/waldir-borges-93789629b
+- E-mail: wbslouzada151@gmail.com
