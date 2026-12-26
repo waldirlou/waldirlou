@@ -8,6 +8,10 @@ Sou Analista de Suporte N1 na Digifarma desde janeiro de 2026 e estudante de Sis
 
 Assistente de suporte com IA em produção, desenvolvido com Python, Streamlit e Groq. O projeto conta com base de conhecimento própria, envio de capturas de tela, fila de aprovação de aprendizado, notificações e painel de administração.
 
+## Projetos
+
+- **[Análise de Vendas de Farmácia](https://github.com/waldirlou/analise-vendas-farmacia)** — análise de vendas de farmácia com Python/Pandas, SQL e Excel, com KPIs, sazonalidade e curva ABC sobre dados sintéticos.
+
 ## Tecnologias
 
 - Python
